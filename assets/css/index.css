@@ -90,6 +90,8 @@ p {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
+  margin-bottom: 0px;
+  padding-bottom: 0px;
   opacity: 0.85;
 }
 
